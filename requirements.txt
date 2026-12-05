@@ -1,6 +1,5 @@
 
-discord.py
+discord.py[voice]
 gtts
-PyNaCl
 flask
 yt-dlp
